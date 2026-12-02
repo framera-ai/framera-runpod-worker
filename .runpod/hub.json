@@ -1,0 +1,39 @@
+{
+  "title": "Framera AI Video Generator",
+  "description": "Whole AI films up to a minute long from one prompt: the same characters in every shot, dialogue, sound and music, in up to 1080p. Runs on a small CPU worker with your Framera API key.",
+  "type": "serverless",
+  "category": "video",
+  "iconUrl": "https://framera.ai/logo.png",
+  "config": {
+    "runsOn": "CPU",
+    "cpuFlavor": "cpu3c",
+    "containerDiskInGb": 5,
+    "env": [
+      {
+        "key": "FRAMERA_API_KEY",
+        "input": {
+          "name": "Framera API key",
+          "type": "string",
+          "description": "Your Framera API key (fr_live_...). Create one at https://developer.framera.ai. Films are billed to your Framera account.",
+          "default": "",
+          "advanced": false
+        }
+      },
+      {
+        "key": "DEFAULT_RESOLUTION",
+        "input": {
+          "name": "Default resolution",
+          "type": "string",
+          "description": "Used when a request does not set resolution.",
+          "options": [
+            { "label": "480p", "value": "480p" },
+            { "label": "720p", "value": "720p" },
+            { "label": "1080p", "value": "1080p" }
+          ],
+          "default": "720p",
+          "advanced": true
+        }
+      }
+    ]
+  }
+}

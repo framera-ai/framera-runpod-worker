@@ -1,0 +1,12 @@
+{
+  "tests": [
+    {
+      "name": "api_info",
+      "input": { "action": "info" },
+      "timeout": 60000
+    }
+  ],
+  "config": {
+    "cpuFlavor": "cpu3c"
+  }
+}
