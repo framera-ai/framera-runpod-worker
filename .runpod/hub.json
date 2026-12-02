@@ -1,6 +1,6 @@
 {
   "title": "Framera AI Video Generator",
-  "description": "Whole AI films up to a minute long from one prompt: the same characters in every shot, dialogue, sound and music, in up to 1080p. Runs on a small CPU worker with your Framera API key.",
+  "description": "Odyssey 1 Ultra video generation with native audio: text-to-video and image-to-video, up to a minute in one request, multi-shot with consistent characters, dialogue, sound effects and music, up to 1080p. Runs on a small CPU worker with your Framera API key.",
   "type": "serverless",
   "category": "video",
   "iconUrl": "https://framera.ai/logo.png",
@@ -14,7 +14,7 @@
         "input": {
           "name": "Framera API key",
           "type": "string",
-          "description": "Your Framera API key (fr_live_...). Create one at https://developer.framera.ai. Films are billed to your Framera account.",
+          "description": "Your Framera API key (fr_live_...). Create one at https://developer.framera.ai. Videos are billed to your Framera account.",
           "default": "",
           "advanced": false
         }
